@@ -51,12 +51,15 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 
         -- Cursor
         vim.api.nvim_set_hl(0, "CursorInsert", { bg = fg_color, fg = fg_color })
-        vim.api.nvim_set_hl(0, "CursorLine", { bg = "#232323" })
+        -- vim.api.nvim_set_hl(0, "CursorLine", { bg = "#232323" })
+        vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE", underline = true, sp = "white", fg = "white" })
+        vim.api.nvim_set_hl(0, "CursorLineNr", { bg = "NONE" })
 
         -- UI
         vim.api.nvim_set_hl(0, "Normal", { fg = fg_color, bg = bg_color })
         vim.api.nvim_set_hl(0, "NormalFloat", { fg = fg_color, bg = bg_color })
 
+        -- Indent
         vim.cmd.highlight("IndentLine guifg=" .. comment_color)
         vim.cmd.highlight("IndentLineCurrent guifg=" .. key_color)
     end,

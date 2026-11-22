@@ -60,10 +60,10 @@ shell-integration = fish
 
 macos-icon-frame = chrome
 
-window-width = 105
-window-height = 30
-# window-width = 210
-# window-height = 60
+# window-width = 105
+# window-height = 30
+window-width = 210
+window-height = 60
 window-save-state = always
 background-opacity = 0.85
 background-blur = true
