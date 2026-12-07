@@ -52,7 +52,8 @@ vim.api.nvim_create_autocmd("ColorScheme", {
         -- Cursor
         vim.api.nvim_set_hl(0, "CursorInsert", { bg = fg_color, fg = fg_color })
         -- vim.api.nvim_set_hl(0, "CursorLine", { bg = "#232323" })
-        vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE", underline = true, sp = "white", fg = "white" })
+        -- vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE", underline = true, sp = "white", fg = "white" })
+        vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE", underline = true, sp = "#4a4a4a" })
         vim.api.nvim_set_hl(0, "CursorLineNr", { bg = "NONE" })
 
         -- UI

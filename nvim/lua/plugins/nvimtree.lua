@@ -24,7 +24,8 @@ return {
         },
         opts = {
             view = {
-                side = "right",
+                -- side = "right",
+                side = "left",
             },
             filters = {
                 git_ignored = false,
@@ -46,6 +47,23 @@ return {
                 },
             },
         },
+        config = function(_, opts)
+            require("nvim-tree").setup(opts)
+            local nvim_tree_dir_color = "#cccccc"
+
+            local function set_folder_hl()
+                local hl_opts = { fg = nvim_tree_dir_color, bold = false }
+                vim.api.nvim_set_hl(0, "NvimTreeFolderName", hl_opts)
+                vim.api.nvim_set_hl(0, "NvimTreeOpenedFolderName", hl_opts)
+                vim.api.nvim_set_hl(0, "NvimTreeEmptyFolderName", hl_opts)
+            end
+
+            set_folder_hl()
+            vim.api.nvim_create_autocmd("ColorScheme", {
+                group = vim.api.nvim_create_augroup("CustomNvimTreeFolderHl", { clear = true }),
+                callback = set_folder_hl,
+            })
+        end,
     },
 
     -- buffer line

@@ -1,10 +1,7 @@
 if status is-interactive
 
 # Environment paths
-
-# [personal cli project] todo
-set -Ux fish_user_paths $fish_user_paths ~/.local/bin # test
-set -Ux fish_user_paths $fish_user_paths ~/.cargo/bin/ # main
+set -U fish_user_paths ~/.local/bin $fish_user_paths
 
 # Homebrew
 set -gx PATH /opt/homebrew/bin $PATH
@@ -14,10 +11,6 @@ set -gx PATH $HOME/.local/bin $PATH
 function vim
 	nvim $argv
 end
-
-# Bun
-set --export BUN_INSTALL "$HOME/.bun"
-set --export PATH $BUN_INSTALL/bin $PATH
 
 # Go protoc
 set -gx PATH $PATH /Users/cham/go/bin
@@ -55,7 +48,8 @@ end
 function fish_prompt
     # 自定义用户名和主机名
     # set my_user "devcham"
-    set my_user "spikycham"
+    # set my_user "spikycham"
+    set my_user "zcch"
 
     # 当前路径配置
     set full_path (pwd)
