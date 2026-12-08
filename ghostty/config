@@ -45,11 +45,11 @@ adjust-cell-height = -15%
 
 # font-family = Iosevka Nerd Font Mono
 
-theme = GitHub Dark Default
+# theme = GitHub Dark Default
 # theme = Adwaita Dark
-# theme = Builtin Light
+theme = Builtin Light
 # theme = Builtin Dark
-foreground = #cccccc
+# foreground = #cccccc
 
 # adjust-cell-height = 10%
 # adjust-cell-width = -10%
@@ -67,8 +67,8 @@ macos-icon-frame = chrome
 window-width = 210
 window-height = 80
 window-save-state = always
-background-opacity = 0.85
-background-blur = true
+# background-opacity = 0.85
+# background-blur = true
 
 quit-after-last-window-closed = true
 

@@ -49,7 +49,8 @@ return {
         },
         config = function(_, opts)
             require("nvim-tree").setup(opts)
-            local nvim_tree_dir_color = "#cccccc"
+            local nvim_tree_dir_color = "#000000"
+            -- local nvim_tree_dir_color = "#cccccc"
 
             local function set_folder_hl()
                 local hl_opts = { fg = nvim_tree_dir_color, bold = false }
