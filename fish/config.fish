@@ -49,7 +49,7 @@ function fish_prompt
     # 自定义用户名和主机名
     # set my_user "devcham"
     # set my_user "spikycham"
-    set my_user "zcch"
+    set my_user "zcch1"
 
     # 当前路径配置
     set full_path (pwd)
@@ -61,7 +61,6 @@ function fish_prompt
         # set rel_path "["(basename $full_path)"]"
     end
 
-    # set_color "#a091f8"
     set_color blue
     echo -n $my_user
     set_color normal

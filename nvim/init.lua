@@ -1,7 +1,8 @@
 require("config.options")
 require("config.lazy")
 
-require("config.theme-light")
+require("config.theme-lob")
+-- require("config.theme-light")
 -- require("config.theme-dark")
 -- require("config.theme-ob")
 -- require("config.theme-dark-gruvbox")
